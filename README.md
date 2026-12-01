@@ -9,3 +9,17 @@ Include:
 - Tools and Technologies
 - Key Insights
 - Dashboard Screenshots
+
+- ## Dashboard Preview
+
+### 1. Sales Overview
+![Overview](Dashboard-Screenshots/01-Overview.png)
+
+### 2. Profit Analysis
+![Profit](Dashboard-Screenshots/02-Profit-Analysis.png)
+
+### 3. Customer Analysis
+![Customers](Dashboard-Screenshots/03-Customer-Analysis.png)
+
+### 4. Product Analysis
+![Products](Dashboard-Screenshots/04-Product-Analysis.png)
